@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xpress Shuttle</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: 3rem;
+      line-height: 1.2;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #94a3b8;
+      font-size: 1rem;
+      max-width: 600px;
+    }
+
+    .center {
+      text-align: center;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 28px;
+      background: linear-gradient(135deg, #6366f1, #22d3ee);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding-top: 120px;
+    }
+
+    .tagline {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: #cbd5f5;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      padding: 25px;
+      border-radius: 12px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    /* IMAGE PLACEHOLDER */
+    .image-box {
+      height: 300px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #1e293b, #334155);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #64748b;
+      font-size: 1rem;
+    }
+
+    /* CTA SECTION */
+    .cta {
+      text-align: center;
+      padding-bottom: 120px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Not a cab. Not a bus.<br>A smarter daily commute.</h1>
+    <p class="tagline">
+      Xpress Shuttle is redefining urban mobility for professionals in cities like Bangalore and Mumbai.
+    </p>
+    <a href="#cta" class="btn">Join the Waitlist</a>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="center">
+    <h2>The Problem</h2>
+    <p>
+      Daily commuting in Indian metros is broken. Cabs are expensive and unreliable. Buses are overcrowded and uncomfortable.
+      Professionals lose hours every week stuck in traffic with no predictable solution.
+    </p>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="center">
+    <h2>The Solution</h2>
+    <p>
+      Xpress Shuttle offers a smart, tech-enabled shared commute. Fixed routes, guaranteed seats, and optimized schedules—
+      designed specifically for urban professionals.
+    </p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section>
+    <h2 class="center">How It Works</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>1. Book Your Seat</h3>
+        <p>Select your route and time through our app.</p>
+      </div>
+      <div class="card">
+        <h3>2. Predictable Pickup</h3>
+        <p>Board from fixed stops with real-time tracking.</p>
+      </div>
+      <div class="card">
+        <h3>3. Comfortable Ride</h3>
+        <p>Enjoy a smooth, seated commute—no crowding.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section>
+    <h2 class="center">Why Xpress Shuttle</h2>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Comfort</h3>
+        <p>Guaranteed seating, clean vehicles, stress-free rides.</p>
+      </div>
+      <div class="card">
+        <h3>Reliability</h3>
+        <p>Fixed schedules and optimized routes you can depend on.</p>
+      </div>
+      <div class="card">
+        <h3>Affordability</h3>
+        <p>More cost-effective than daily cab usage.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMAGE -->
+  <section>
+    <div class="image-box">
+      Marketing Image Placeholder
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="cta" class="cta">
+    <h2>Ready to rethink your commute?</h2>
+    <p>
+      Join early users and be part of the future of urban mobility.
+    </p>
+    <a href="#" class="btn">Get Early Access</a>
+  </section>
+
+</body>
+</html>
